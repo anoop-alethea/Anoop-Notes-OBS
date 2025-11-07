@@ -1,0 +1,17 @@
+# Obsidian workspace files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Cache files
+.obsidian/cache
+
+# Plugin workspace settings
+.obsidian/plugins/*/data.json
+
+# Trash
+.trash/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
